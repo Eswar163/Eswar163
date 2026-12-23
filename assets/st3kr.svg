@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="154" viewBox="0 0 760 154" font-family="Segoe UI,Arial,sans-serif"><defs><linearGradient id="r" x2="0" y2="1"><stop stop-color="#ff978c"/><stop offset=".5" stop-color="#ff3959"/><stop offset="1" stop-color="#ac103d"/></linearGradient><g id="wing">
+<path d="M0 2L-67 -40 -54 7 -40 33 0 66Z" fill="#1d101c"/>
+<path d="M0 0L-68 -44 -54 7 -26 21 -47 -18 0 10Z" fill="url(#r)"/>
+<path d="M-46 9L-9 23 0 54 -35 28Z" fill="url(#r)"/>
+<path d="M-38 -5L-7 10 -14 16 -29 12Z" fill="#fff4ef"/>
+<path d="M-46 -37L-23 -61H0V-49H-18L-35 -30Z" fill="url(#r)"/>
+<path d="M-18 -39H0V-12L-27 -30Z" fill="#f22e51"/>
+<g stroke="#f44864" fill="none" stroke-width="1.4"><path d="M-86 -9H-146L-166 -29H-236M-86 0H-290M-86 9H-146L-166 29H-236" opacity=".5"/><path d="M-91 0H-293" stroke-dasharray="24 184"><animate attributeName="stroke-dashoffset" values="0;208" dur="3s" repeatCount="indefinite"/></path></g>
+<g fill="#ff5265"><circle cx="-238" cy="-29" r="3"/><circle cx="-238" cy="29" r="3"/><circle cx="-293" r="3"/></g></g></defs>
+<g transform="translate(380 78)"><use href="#wing"/><use href="#wing" transform="scale(-1 1)"/><path d="M-7 22L0 15 7 22 0 42Z" fill="#ffceb9"/></g></svg>
